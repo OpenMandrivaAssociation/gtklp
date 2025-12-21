@@ -13,6 +13,11 @@ Source1:	gtklp-icon48.png
 Source2:	gtklp-icon32.png
 Source3:	gtklp-icon16.png
 Patch1:		gtklp-1.3.4-mdv-fix-str-fmt.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	cups-common
 BuildRequires:	cups-devel
 BuildRequires:	pkgconfig(gtk+-2.0)
