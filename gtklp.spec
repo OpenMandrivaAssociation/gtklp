@@ -39,7 +39,7 @@ A GTK front-end for CUPS.
 
 %prep
 %setup -q
-%patch1 -p1 -b .strfmt
+%patch 1 -p1 -b .strfmt
 
 sed -e '/DEF_BROWSER_CMD/{s:netscape:firefox:}' \
 	-e '/DEF_HELP_HOME/{s:631/sum.html#STANDARD_OPTIONS:631/help/:}' \
